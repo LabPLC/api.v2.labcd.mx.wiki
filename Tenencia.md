@@ -30,6 +30,7 @@ ___
 * **adeudos** - (string)
 
 **Descripción:** Años registrados como adeudo en el registro de la placa.
+
 Ejemplo: **2014,2015,2016**
 
 ___
