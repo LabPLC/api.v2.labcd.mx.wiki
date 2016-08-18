@@ -14,6 +14,7 @@ ___
 
 Ejemplo: **123ABC**
 
+___
 ### Respuesta
 
 * **placa_response** - (string)
