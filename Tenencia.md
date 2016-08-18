@@ -10,13 +10,16 @@ ___
 
 * **placa** - (string)
 
-**Descripción:** Debe ser una placa válida de la Ciudad de México. La petición se hace en **mayúsculas** sin espacios ni guiones. Ejemplo: **123ABC**
+**Descripción:** Debe ser una placa válida de la Ciudad de México. La petición se hace en **mayúsculas** sin espacios ni guiones. 
+
+Ejemplo: **123ABC**
 
 ### Respuesta
 
 * **placa_response** - (string)
 
 **Descripción:** Placa de la cual se está haciendo la consulta.
+
 Ejemplo: **123ABC**
 ___
 * **tiene_adeudos** - (string)
